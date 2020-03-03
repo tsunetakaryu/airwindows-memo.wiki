@@ -6,7 +6,7 @@
 
 插件家族：Channel _X_
 
-迭代关系：Channel 7 > Channel 6 > Channel 5
+迭代关系：Channel 5 -> Channel 6 -> Channel 7
 
 ## 参数
 * Console：（范围 Neve / API / SSL）选择染色类型
