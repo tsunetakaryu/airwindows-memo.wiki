@@ -8,7 +8,7 @@
 
 插件家族：DeEss
 
-迭代关系：DeBess > DeEss
+迭代关系：DeEss -> DeBess
 
 
 
